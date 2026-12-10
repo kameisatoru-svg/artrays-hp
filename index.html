@@ -315,6 +315,37 @@ a:hover{color:var(--gold-deep)}
   .site-footer .wrap{flex-direction:column;gap:6px;font-size:12px}
   .footer-right{align-items:flex-start;gap:10px;margin-top:8px}
 }
+
+/* まずはLINEで無料相談（最初の写真の下の帯） */
+.soudan{background:#1f1d1a;color:#f3eee6;padding:48px 0 52px;border-top:3px solid #06C755}
+.soudan .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.soudan-top{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.soudan-label{font-family:Georgia,serif;letter-spacing:.3em;font-size:13px;color:#c9a56a;margin:0 0 8px}
+.soudan-ttl{font-size:clamp(26px,3.4vw,36px);font-weight:700;line-height:1.35;margin:0}
+.soudan-ttl b{color:#06C755}
+.soudan-sub{margin:10px 0 0;font-size:15px;line-height:1.8;color:#d8d0c4}
+.soudan-cta{display:flex;flex-direction:column;align-items:center;gap:10px}
+.soudan-btn{display:inline-flex;align-items:center;gap:12px;background:#06C755;color:#fff!important;font-weight:700;font-size:20px;padding:18px 34px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(6,199,85,.35)}
+.soudan-btn:hover{filter:brightness(1.06)}
+.soudan-btn img{width:30px;height:30px;border-radius:8px}
+.soudan-more{display:inline-flex;align-items:center;justify-content:center;color:#f3eee6!important;font-weight:700;font-size:17px;padding:13px 30px;border:2px solid #c9a56a;border-radius:999px;text-decoration:none}
+.soudan-more:hover{background:rgba(201,165,106,.15)}
+.soudan-steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:st}
+.soudan-steps li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:16px 18px;font-size:15px;line-height:1.6;display:flex;gap:12px;align-items:flex-start}
+.soudan-steps li::before{counter-increment:st;content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:#06C755;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif}
+.soudan-steps b{display:block;color:#fff;font-size:16px}
+.soudan-steps small{color:#bfb6a8;font-size:13px}
+@media (max-width:760px){.soudan{padding:36px 0 40px}.soudan-cta{width:100%}.soudan-btn{width:100%;justify-content:center;font-size:18px;padding:16px 20px}.soudan-more{width:100%;box-sizing:border-box}.soudan-steps{grid-template-columns:1fr;gap:10px;margin-top:24px}}
+
+/* ヘッダー直下：LINEで無料相談の帯（最初の画面で必ず見える） */
+.topline{position:relative;z-index:5;background:#06C755;color:#fff}
+.topline .wrap{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+.topline-t{font-weight:700;font-size:16px;letter-spacing:.03em}
+.topline-b{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#06A846!important;font-weight:700;font-size:15px;padding:8px 20px;border-radius:999px;text-decoration:none}
+.topline-b img{width:22px;height:22px;border-radius:6px}
+.topline-m{display:inline-flex;align-items:center;color:#fff!important;font-weight:700;font-size:15px;padding:7px 18px;border:2px solid #fff;border-radius:999px;text-decoration:none}
+.topline-m:hover{background:rgba(255,255,255,.15)}
+@media (max-width:760px){.topline .wrap{padding:10px 14px;gap:8px 12px}.topline-t{font-size:14px;width:100%;text-align:center}.topline-b{font-size:14px;padding:7px 14px}.topline-m{font-size:14px;padding:6px 14px}}
 </style>
 </head>
 <body>
@@ -345,6 +376,13 @@ a:hover{color:var(--gold-deep)}
 <main id="top">
 
 <div class="photo-band">
+<div class="topline">
+  <div class="wrap">
+    <span class="topline-t">LINEでのご相談・お見積りは無料です</span>
+    <a class="topline-b" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener"><img src="/assets/flow/logo.png" alt="" width="22" height="22">LINEで相談する</a>
+    <a class="topline-m" href="/flow/">相談の進め方を見る ›</a>
+  </div>
+</div>
 <section class="hero">
   <picture class="hero-bg">
     <source media="(max-width:900px)" srcset="assets/hero-sp.webp" type="image/webp">
@@ -364,7 +402,7 @@ a:hover{color:var(--gold-deep)}
         <div class="hero-btns">
           <div class="hero-consult">
             <a class="btn btn-orange" href="#contact">相談する</a>
-            <a class="btn btn-line-hero" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener">LINEで相談する</a>
+            <a class="btn btn-line-hero" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener">LINEで相談する（無料）</a>
           </div>
           <a class="btn btn-ghost-light" href="#works">施工事例を見る
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
@@ -387,6 +425,28 @@ a:hover{color:var(--gold-deep)}
   </div>
 </section>
 </div>
+
+<section class="soudan" aria-labelledby="soudan-title">
+  <div class="wrap">
+    <div class="soudan-top">
+      <div>
+        <p class="soudan-label">FREE CONSULTATION</p>
+        <h2 class="soudan-ttl" id="soudan-title">まずは、<b>LINEで無料相談</b>。</h2>
+        <p class="soudan-sub">気になる所の写真とご希望を送るだけ。<br>ご相談・お見積りは無料です。</p>
+      </div>
+      <div class="soudan-cta">
+        <a class="soudan-btn" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener"><img src="/assets/flow/logo.png" alt="" width="30" height="30">LINEで相談する（無料）</a>
+        <a class="soudan-more" href="/flow/">相談の進め方を見る ›</a>
+      </div>
+    </div>
+    <ol class="soudan-steps">
+      <li><span><b>友だち追加</b><small>上のボタンから、アート・レイズを追加</small></span></li>
+      <li><span><b>写真とご希望を送る</b><small>枚数が多く、詳しいほど精度が上がります</small></span></li>
+      <li><span><b>お見積りが届く</b><small>打合せが要る内容は、まず概算をお伝えします</small></span></li>
+    </ol>
+  </div>
+</section>
+
 
 <section class="service" id="service" aria-labelledby="service-title">
   <div class="wrap">
@@ -651,7 +711,7 @@ a:hover{color:var(--gold-deep)}
     </div>
     <div class="contact-actions">
       <a class="contact-tel" href="tel:0977210603">0977-21-0603</a>
-      <a class="btn btn-line" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener">LINEで相談する</a>
+      <a class="btn btn-line" href="https://line.me/R/ti/p/@369omvou" target="_blank" rel="noopener">LINEで相談する（無料）</a>
       <a class="btn btn-orange" href="https://docs.google.com/forms/d/e/1FAIpQLSe8YiPKKKSSd-awITM0OBjjBnWzbDYSBNqgRd7YxAQeyYthRA/viewform" target="_blank" rel="noopener">フォームで問い合わせる</a>
       <div class="contact-line">
         <p class="contact-line-text"><b>LINEでも相談できます</b>QRコードを読み取って友だち追加<br>写真を送るだけでも大丈夫です</p>
